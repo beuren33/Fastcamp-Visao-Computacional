@@ -1,0 +1,6 @@
+# modelos e pacotes grandes (baixados pelos notebooks)
+*.zip
+*.caffemodel
+*.pb
+__pycache__/
+.ipynb_checkpoints/
