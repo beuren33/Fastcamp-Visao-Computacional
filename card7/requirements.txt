@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy<2
+pandas
+opencv-python
+matplotlib
+kaggle
+segmentation-models-pytorch
+timm
+imgaug
